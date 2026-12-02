@@ -1,0 +1,26 @@
+{
+  "id": "ad0878cc-10e1-44fe-b76f-2997d303c5bd",
+  "lane": "briefing",
+  "status": "Scheduled",
+  "sequence": 0,
+  "created": "2026-12-02T09:42:36-05:00",
+  "lastModified": "2026-12-02T09:42:36-05:00",
+  "title": "Microsoft Ignite Recap 2026 - Webinar",
+  "start": "2026-12-16T15:00:00-05:00",
+  "end": "2026-12-16T16:30:00-05:00",
+  "timeZone": "America/New_York",
+  "timeZoneLabel": "ET",
+  "location": "Online",
+  "description": "Catch up on Microsoft Ignite 2026 announcements with Microsoft experts and explore what they mean for your organization and Azure environment. The webinar covers Microsoft Copilot, Microsoft IQ and Foundry, security and governance for AI agents, and Azure and data updates. Register individually; registrations are initially waitlisted and confirmed after approval.",
+  "audience": "People interested in Microsoft Ignite announcements and their implications for their organization and Azure environment.",
+  "audienceSummary": "Teams exploring Microsoft Ignite announcements",
+  "takeaway": "Understand the latest Copilot, AI agent, security, Azure, and data announcements and consider practical next steps.",
+  "topicCategories": ["ai-agents", "security", "data-analytics"],
+  "topics": [
+    "Microsoft Copilot Workspaces, Autopilot, Copilot Code, and business application connections",
+    "Microsoft IQ, Microsoft Foundry, AI agents, and model updates",
+    "Security and governance for AI agents",
+    "Azure infrastructure, database, and Fabric updates for AI in production"
+  ],
+  "registrationUrl": "https://ms-workshops.cloudevents.ai/ms-innovation-workshops/events/ad0878cc-10e1-44fe-b76f-2997d303c5bd"
+}
