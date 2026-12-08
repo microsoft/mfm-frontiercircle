@@ -2,12 +2,12 @@
   "id": "0f992fbc-7567-4106-98d2-c0529baa1d20",
   "lane": "lab",
   "status": "Scheduled",
-  "sequence": 0,
+  "sequence": 1,
   "created": "2026-11-03T10:57:11-05:00",
-  "lastModified": "2026-11-03T10:57:11-05:00",
+  "lastModified": "2026-12-08T13:47:52-05:00",
   "title": "AI-Assisted Development with GitHub Copilot",
-  "start": "2026-12-09T13:00:00-05:00",
-  "end": "2026-12-09T17:00:00-05:00",
+  "start": "2027-01-21T13:00:00-05:00",
+  "end": "2027-01-21T17:00:00-05:00",
   "timeZone": "America/New_York",
   "timeZoneLabel": "ET",
   "location": "Online",
@@ -22,6 +22,5 @@
     "Automate deployment with GitHub Actions and secrets",
     "Enhance apps with prompts, features, and collaboration through Copilot Agent"
   ],
-  "registrationDeadline": "2026-12-08T13:00:00-05:00",
   "registrationUrl": "https://ms-workshops.cloudevents.ai/ms-innovation-workshops/events/0f992fbc-7567-4106-98d2-c0529baa1d20"
 }

@@ -1,6 +1,6 @@
 window.frontierCircleEventData = {
   "schemaVersion": 1,
-  "lastUpdated": "2026-12-02T09:42:36-05:00",
+  "lastUpdated": "2026-12-08T13:47:52-05:00",
   "calendarUrl": "https://microsoft.github.io/mfm-frontiercircle/calendar.ics",
   "topicCategories": [
     {
@@ -206,40 +206,6 @@ window.frontierCircleEventData = {
       "registrationDeadline": null,
       "registrationUrl": "https://msevents.microsoft.com/event?id=219396618",
       "eventIcsUrl": "events/ics/2026-12-08-mastering-github-copilot-sdlc.ics"
-    },
-    {
-      "id": "0f992fbc-7567-4106-98d2-c0529baa1d20",
-      "lane": "lab",
-      "laneName": "Build & Skill Labs",
-      "laneLabel": "Lab",
-      "laneEmoji": "🧪",
-      "status": "Scheduled",
-      "sequence": 0,
-      "created": "2026-11-03T10:57:11-05:00",
-      "lastModified": "2026-11-03T10:57:11-05:00",
-      "summary": "🧪 Lab | AI-Assisted Development with GitHub Copilot",
-      "title": "AI-Assisted Development with GitHub Copilot",
-      "start": "2026-12-09T13:00:00-05:00",
-      "end": "2026-12-09T17:00:00-05:00",
-      "timeZone": "America/New_York",
-      "timeZoneLabel": "ET",
-      "location": "Online",
-      "description": "In this hands-on lab, use GitHub Copilot to accelerate generative AI app development. Explore Copilot's core features, scaffold and refactor a summarizer web app, integrate Azure OpenAI, and automate deployment to Azure using GitHub Actions. Practice contextual prompts, improve application UI and real-time features, and streamline issues and pull requests with GitHub Copilot Agent.",
-      "audience": "Developers interested in hands-on AI-assisted application development with GitHub Copilot in VS Code, Azure OpenAI, and GitHub Actions.",
-      "audienceSummary": "Developers exploring AI-assisted application development",
-      "takeaway": "Build, refactor, and test an Azure OpenAI web app with GitHub Copilot, then automate deployment with GitHub Actions.",
-      "topicCategories": [
-        "ai-agents"
-      ],
-      "topics": [
-        "Use GitHub Copilot in VS Code for AI-assisted app development",
-        "Build, refactor, and test an Azure OpenAI web app",
-        "Automate deployment with GitHub Actions and secrets",
-        "Enhance apps with prompts, features, and collaboration through Copilot Agent"
-      ],
-      "registrationDeadline": "2026-12-08T13:00:00-05:00",
-      "registrationUrl": "https://ms-workshops.cloudevents.ai/ms-innovation-workshops/events/0f992fbc-7567-4106-98d2-c0529baa1d20",
-      "eventIcsUrl": "events/ics/2026-12-09-ai-assisted-development-github-copilot.ics"
     },
     {
       "id": "1dc26a3e-6b77-4fe1-a1a0-516802753ded",
@@ -451,6 +417,40 @@ window.frontierCircleEventData = {
       "registrationDeadline": null,
       "registrationUrl": "https://msevents.microsoft.com/event?id=1908106858",
       "eventIcsUrl": "events/ics/2026-12-17-mastering-github-copilot-sdlc.ics"
+    },
+    {
+      "id": "0f992fbc-7567-4106-98d2-c0529baa1d20",
+      "lane": "lab",
+      "laneName": "Build & Skill Labs",
+      "laneLabel": "Lab",
+      "laneEmoji": "🧪",
+      "status": "Scheduled",
+      "sequence": 1,
+      "created": "2026-11-03T10:57:11-05:00",
+      "lastModified": "2026-12-08T13:47:52-05:00",
+      "summary": "🧪 Lab | AI-Assisted Development with GitHub Copilot",
+      "title": "AI-Assisted Development with GitHub Copilot",
+      "start": "2027-01-21T13:00:00-05:00",
+      "end": "2027-01-21T17:00:00-05:00",
+      "timeZone": "America/New_York",
+      "timeZoneLabel": "ET",
+      "location": "Online",
+      "description": "In this hands-on lab, use GitHub Copilot to accelerate generative AI app development. Explore Copilot's core features, scaffold and refactor a summarizer web app, integrate Azure OpenAI, and automate deployment to Azure using GitHub Actions. Practice contextual prompts, improve application UI and real-time features, and streamline issues and pull requests with GitHub Copilot Agent.",
+      "audience": "Developers interested in hands-on AI-assisted application development with GitHub Copilot in VS Code, Azure OpenAI, and GitHub Actions.",
+      "audienceSummary": "Developers exploring AI-assisted application development",
+      "takeaway": "Build, refactor, and test an Azure OpenAI web app with GitHub Copilot, then automate deployment with GitHub Actions.",
+      "topicCategories": [
+        "ai-agents"
+      ],
+      "topics": [
+        "Use GitHub Copilot in VS Code for AI-assisted app development",
+        "Build, refactor, and test an Azure OpenAI web app",
+        "Automate deployment with GitHub Actions and secrets",
+        "Enhance apps with prompts, features, and collaboration through Copilot Agent"
+      ],
+      "registrationDeadline": null,
+      "registrationUrl": "https://ms-workshops.cloudevents.ai/ms-innovation-workshops/events/0f992fbc-7567-4106-98d2-c0529baa1d20",
+      "eventIcsUrl": "events/ics/2026-12-09-ai-assisted-development-github-copilot.ics"
     }
   ]
 };
